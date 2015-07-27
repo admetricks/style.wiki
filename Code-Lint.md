@@ -2,14 +2,14 @@ In Sublime
 
 We are using this plugins
 
-* GitGutter (Git)
+* [GitGutter](https://github.com/jisaacks/GitGutter) (Git)
 
 And these code linters
 
-* Flak8Lint (Python pep8)
-* Sublime Lint ESLint (Javascript)
-* Sublime Lint htmltidy (HTML)
-* Sublime Lint css-lint (CSS)
+* [Flak8Lint](https://github.com/dreadatour/Flake8Lint) (Python)
+* [SublimeLinter ESLint](https://github.com/roadhump/SublimeLinter-eslint) (Javascript)
+* [SublimeLinter html-tidy](https://github.com/SublimeLinter/SublimeLinter-html-tidy) (HTML)
+* [SublimeLinter css-lint](https://github.com/SublimeLinter/SublimeLinter-csslint) (CSS)
 
 You can install them in Package Control
 
