@@ -15,4 +15,4 @@ You can install them in Package Control
 
 The configs are in this repo.
 
-_Every time you touch a file you should leave it cleaner than you found it_ (fix all lint issues)
+_"Every time you touch a file you should leave it cleaner than you found it"_ (fix all lint issues)
