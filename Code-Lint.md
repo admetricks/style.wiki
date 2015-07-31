@@ -10,6 +10,7 @@ And these code linters
 * [SublimeLinter ESLint](https://github.com/roadhump/SublimeLinter-eslint) (Javascript)
 * [SublimeLinter html-tidy](https://github.com/SublimeLinter/SublimeLinter-html-tidy) (HTML)
 * [SublimeLinter css-lint](https://github.com/SublimeLinter/SublimeLinter-csslint) (CSS)
+* [SublimeLinter shellcheck](https://github.com/koalaman/shellcheck) (BASH)
 
 You can install them in Package Control
 
