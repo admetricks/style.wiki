@@ -50,7 +50,17 @@ To develop you need to follow this steps:
 
     >"[#87511218] Implemented the Mixpanel Hook"
 
-9. In the description, describe your solution, comment any important lines
+9. In the description, describe the issue and your solution, comment any important lines
+
+   >You can use these titles: Issue, Story, Cause, Solution
+
+   >**Issue**: (for bugs)
+
+   >**Story**: Need to import user actions to mixpanel
+
+   >**Cause**: (for bugs)
+
+   >**Solution**: Created a new service that gets the data from webhooks and sends it to mixpanel
 
 10. Ask for someone to review your code by mentioning him in the Pull Request
 
